@@ -1,0 +1,8 @@
+mysql-connector-python
+flask
+flask-cors
+Werkzeug
+redis
+psutil
+cryptography
+requests  # For API testing
